@@ -1,1 +1,1 @@
-# 1500_lab2_Ricketts
+# 1500_lab2-Ricketts
